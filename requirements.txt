@@ -13,7 +13,7 @@ onnxruntime>=1.16.3
 
 # Optional but recommended
 pandas>=1.1.4  # If you plan to extend with data analysis
-seaborn>=0.11.0  # For visualizing data if needed
+seaborn>=0.13.2  # For visualizing data if needed
 requests>=2.32.0  # Pinned for security as per previous note
 setuptools>=70.0.0  # Pinned for compatibility/security
 
