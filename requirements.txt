@@ -6,7 +6,7 @@ streamlit-webrtc>=0.45.0
 av>=10.0.0
 
 # PyTorch and ONNX
-torch>=2.2.0
+torch>=2.11.0
 torchvision>=0.15.2
 onnx>=1.16.2
 onnxruntime>=1.16.3
